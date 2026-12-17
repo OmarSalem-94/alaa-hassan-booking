@@ -1,6 +1,5 @@
-// Paste the Supabase Project URL and anon/publishable key here.
-// This key is intended for browser use; never put a service_role/secret key here.
+// Public browser configuration. Keep Supabase Row Level Security enabled.
 window.BOOKING_CONFIG = {
-  url: "YOUR_SUPABASE_PROJECT_URL",
-  anonKey: "YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY"
+  url: "https://ndnfdfvprcvgfkwjcfgp.supabase.co",
+  anonKey: "sb_publishable_UMAS3powDjP30Kz_tGy1Jg_bTSkf2um"
 };
